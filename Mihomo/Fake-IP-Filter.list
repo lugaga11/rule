@@ -1,36 +1,13 @@
-# Mihomo domain / text。这里只控制返回真实地址，不指定出站策略。
-# 校园服务
-+.zju.edu.cn
-+.zju6.edu.cn
-+.cc98.org
-+.nexushd.org
-
-# 校时和联网检测
+# 校时
 time.*.com
 time.*.gov
 time.*.edu.cn
 ntp.*.com
 +.pool.ntp.org
 +.ntp.org.cn
-+.msftconnecttest.com
-+.msftncsi.com
-connectivitycheck.gstatic.com
-captive.apple.com
-detectportal.firefox.com
 
-# 实时通信
+# STUN
 +.stun.*.*
 +.stun.*.*.*
 +.stun.*.*.*.*
 +.stun.playstation.net
-+.3gppnetwork.org
-
-# 下载、游戏、动态域名。流媒体视频域名保留 Fake-IP。
-+.steamcontent.com
-+.srv.nintendo.net
-+.cdn.nintendo.net
-+.battle.net
-*.*.xboxlive.com
-+.dynv6.net
-+.oray.com
-+.orayimg.com

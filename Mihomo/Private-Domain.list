@@ -1,5 +1,4 @@
-# 局域网 DNS 后缀。使用 domain / text，供局域网直连、真实地址例外和系统 DNS 策略共用。
-# 只放应该交给本地网络解析的后缀。常规地址与反向解析由上游 private.mrs 补充。
+# 交给系统 DNS 解析的局域网后缀
 +.lan
 +.localdomain
 +.home.arpa
