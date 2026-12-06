@@ -1,7 +1,6 @@
 # 浙大校园网。允许按域名解析结果匹配，调用时放在通用私网 IP 规则之前。
 # 基于 https://github.com/SubConv/ZJU-Rule/blob/main/Clash/ZJU-IP.list (CC BY-SA 4.0)
-# 保留原有 IPv4 范围，补充校园 IPv6。
-# 10/8 是共享私网空间。仅为兼容浙大内网切换保留，并非浙大独占。
+
 IP-CIDR,10.0.0.0/8
 
 # IPv6
