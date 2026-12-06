@@ -1,6 +1,5 @@
-# 浙大校园网。允许按域名解析结果匹配，调用时放在通用私网 IP 规则之前。
 # 基于 https://github.com/SubConv/ZJU-Rule/blob/main/Clash/ZJU-IP.list (CC BY-SA 4.0)
-# 公网 IPv4 由域名规则和 cn_ip 分流。
+
 
 IP-CIDR,10.0.0.0/8
 IP-CIDR6,2001:da8:e000::/48
