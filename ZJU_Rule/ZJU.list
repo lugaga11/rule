@@ -1,5 +1,15 @@
-# 浙大内网分流与校园 DNS 共用
+# ZJU 内网
+# 校内直连，校外通过内网穿透或 RVPN 访问
+
+# 域名
 DOMAIN-SUFFIX,zju.edu.cn
 DOMAIN-SUFFIX,zju6.edu.cn
-DOMAIN-SUFFIX,cc98.org
-DOMAIN-SUFFIX,nexushd.org
+
+# CC98
+DOMAIN-KEYWORD,cc98
+
+# NexusHD
+DOMAIN-KEYWORD,nexushd
+
+# VPN
+DOMAIN-SUFFIX,webvpn.zju.edu.cn
