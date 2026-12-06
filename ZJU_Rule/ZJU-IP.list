@@ -1,5 +1,13 @@
-# 校内 IP
-IP-CIDR,10.0.0.0/8
+# Mihomo / Clash classical 规则。调用时应先放校园 DNS 直连例外，再放本表，最后放通用私网规则。
+# 基于 https://github.com/SubConv/ZJU-Rule/blob/main/Clash/ZJU-IP.list (CC BY-SA 4.0)
+# 变更：统一 no-resolve，补充校园 IPv6。保留原有 IPv4 范围。
+# 10/8 是共享私网空间。仅为兼容浙大内网切换保留，并非浙大独占。
+IP-CIDR,10.0.0.0/8,no-resolve
+
+# IPv6
+IP-CIDR6,2001:da8:e000::/48,no-resolve
+
+# IPv4。保留 210.32.175.0/24 的缺口，不扩大到整个 210.32.128.0/18。
 IP-CIDR,58.196.192.0/19,no-resolve
 IP-CIDR,58.196.224.0/20,no-resolve
 IP-CIDR,58.200.100.0/24,no-resolve
